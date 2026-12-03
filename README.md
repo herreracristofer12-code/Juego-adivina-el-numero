@@ -29,6 +29,9 @@ El programa sigue el siguiente procedimiento:
 - **Control de versiones:** GitHub.
 - **Diagrama de flujo:** Representación gráfica del algoritmo.
 
+El siguiente diagrama representa gráficamente la lógica del programa y el proceso que sigue para adivinar el número pensado por el usuario.
+![Diagrama de flujo del juego](flujograma_juego_numero.png)
+
 ## 5. Archivos del proyecto
 
 - `adivina_el_numero.py`: contiene el código fuente del programa.
