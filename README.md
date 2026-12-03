@@ -1,2 +1,51 @@
-# Juego-adivina-el-numero
-Crear un progrma que adivine el número que piensa una persona 
+# Juego: Adivina el Número
+
+## 1. Descripción del proyecto
+
+El proyecto consiste en desarrollar un programa en Python capaz de adivinar el número que piensa una persona, utilizando un algoritmo de búsqueda por intervalos.
+
+El usuario piensa un número entre 1 y 100 y el programa realiza diferentes intentos hasta encontrarlo, recibiendo indicaciones del usuario para saber si el número propuesto es mayor, menor o correcto.
+
+## 2. Objetivo general
+
+Desarrollar un programa en Python que permita adivinar un número mediante estructuras condicionales y repetitivas, aplicando los fundamentos de la lógica de programación.
+
+## 3. Funcionamiento del programa
+
+El programa sigue el siguiente procedimiento:
+
+1. Inicializa el intervalo de búsqueda entre 1 y 100.
+2. Calcula un número intermedio entre los límites establecidos.
+3. Muestra el número propuesto al usuario.
+4. Solicita una respuesta: mayor, menor o correcto.
+5. Actualiza los límites del intervalo según la respuesta.
+6. Repite el procedimiento hasta encontrar el número.
+7. Muestra un mensaje de finalización y el número de intentos realizados.
+
+## 4. Herramientas utilizadas
+
+- **Lenguaje de programación:** Python.
+- **Entorno de desarrollo:** Spyder.
+- **Control de versiones:** GitHub.
+- **Diagrama de flujo:** Representación gráfica del algoritmo.
+
+## 5. Archivos del proyecto
+
+- `adivina_el_numero.py`: contiene el código fuente del programa.
+- `flujograma_juego_numero.png`: contiene el diagrama de flujo del algoritmo.
+
+## 6. Conceptos de programación aplicados
+
+- Variables.
+- Operadores aritméticos y relacionales.
+- Estructuras condicionales (`if`, `elif`, `else`).
+- Estructuras repetitivas (`while`).
+- Entrada y salida de datos (`input` y `print`).
+- Validación de respuestas.
+- Contador de intentos.
+
+## 7. Autor
+
+Cristofer Herrera
+
+Proyecto académico de Lógica de Programación.
