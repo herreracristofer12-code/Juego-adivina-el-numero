@@ -1,4 +1,4 @@
-#Proyecto Adivina el nNúmero
+#Proyecto Adivina el Número
 #===========================
 # Logica de Programación
 # Cristofer Herrera CIB-1A
@@ -19,9 +19,9 @@ respuesta =''
 
 while respuesta != 'correcto' and lim_inferior <= lim_superior:
 
-# Calculo del posible número
-    intento = (lim_superior+lim_inferior)//2
-    intentos=intentos+1
+# Cálculo del posible número
+    intento = (lim_superior + lim_inferior) // 2
+    
 
 # Mostrar intento
     print('Tu número es:')
@@ -30,6 +30,9 @@ while respuesta != 'correcto' and lim_inferior <= lim_superior:
 # Solicitar respuesta del usuario
     respuesta = input('Escribe mayor, menor o correcto').lower().strip()
     print('Tu respuesta es:' , respuesta)
+    
+    if respuesta in ['mayor' , 'menor', 'correcto']:
+        intentos += 1
 
 # Evaluar respuesta del usuario 
     if respuesta == 'mayor':
@@ -41,16 +44,16 @@ while respuesta != 'correcto' and lim_inferior <= lim_superior:
         print('El número es menor')
     
     elif respuesta == 'correcto':
-        print('Encontrmos tu número')
-        print('Gracias por Jugar (=')
+        print('¡Encontramos tu número!')
+        print('¡Gracias por jugar! (=')
         print('Número de intentos:' , intentos)
     
     else:
-        print('ingrese una respuesta valida')
+        print('Ingrese una respuesta válida')
         
         
 if lim_inferior > lim_superior:
     print('Las respuestas son contradictorias.')
-        #break
+        
 
 
