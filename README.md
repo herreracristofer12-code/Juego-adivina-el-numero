@@ -47,7 +47,13 @@ El siguiente diagrama representa gráficamente la lógica del programa y el proc
 - Validación de respuestas.
 - Contador de intentos.
 
-## 7. Autor
+  ## 7. Videos del proyecto
+
+- Video 1: Explicación del proyecto: https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQDSdyhMQawvRJiZhhKu3E7rAbn0LdAQPCJHVhH6BeH4-TI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jnMyyb
+  
+- Video 2: Demostración del funcionamiento: https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQCmF_11yrKpS6MZiraG_KRkAeGvi6oVPvFJHvKA1W3hiZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bqtxeN
+
+## 8. Autor
 
 Cristofer Herrera
 
