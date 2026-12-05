@@ -55,8 +55,11 @@ Proyecto académico de Lógica de Programación.
 
 ## Videos del proyecto
 
+## Videos del proyecto
+
 ### Video 1: Explicación del proyecto
-[Ver video de explicación](https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQCmF_11yrKpS6MZiraG_KRkAeGvi6oVPvFJHvKA1W3hiZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DOCy8r)
+[Ver video de explicación](https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQDSdyhMQawvRJiZhhKu3E7rAbn0LdAQPCJHVhH6BeH4-TI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RFFKxE)
 
 ### Video 2: Demostración del funcionamiento
-[Ver video de demostración](https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQDSdyhMQawvRJiZhhKu3E7rAbn0LdAQPCJHVhH6BeH4-TI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RFFKxE)
+[Ver video de demostración](https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQCmF_11yrKpS6MZiraG_KRkAeGvi6oVPvFJHvKA1W3hiZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DOCy8r)
+
