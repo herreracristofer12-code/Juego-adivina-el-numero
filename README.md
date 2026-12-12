@@ -39,7 +39,20 @@ El proyecto está organizado en los siguientes archivos:
 - `funciones.py`: contiene las funciones para mostrar el menú, presentar las instrucciones, validar las respuestas y ejecutar el juego.
 - `README.md`: contiene la documentación general del proyecto.
 
-## 6. Diagramas del proyecto
+## 6. Versiones del proyecto
+
+El proyecto tuvo una primera versión desarrollada en un solo archivo, denominada `adivina_el_numero.py`, que contenía toda la lógica del juego.
+
+Posteriormente, se realizó una mejora en la organización del código, separándolo en dos archivos:
+
+- `principal.py`: encargado de controlar el menú principal y la ejecución del programa.
+- `funciones.py`: contiene las funciones que permiten mostrar las instrucciones, validar las respuestas y desarrollar el juego.
+
+Esta modificación permitió organizar mejor el código, facilitar su comprensión y mejorar su mantenimiento.
+
+**Nota:** El archivo `adivina_el_numero.py` se conserva en el repositorio como evidencia de la versión inicial del proyecto. La versión final corresponde a `principal.py` y `funciones.py`.
+
+## 7. Diagramas del proyecto
 
 Los siguientes diagramas representan el funcionamiento de las principales partes del programa y la relación entre sus componentes.
 
@@ -49,7 +62,7 @@ Los siguientes diagramas representan el funcionamiento de las principales partes
 - [Diagrama de la función jugar](Diagrama_Flujo_Funcion_Jugar.png)
 - [Diagrama de arquitectura del sistema](Diagrama_Arquitectura_Adivina_El_Numero.png)
 
-## 7. Conceptos de programación aplicados
+## 8. Conceptos de programación aplicados
 
 - Variables y tipos de datos.
 - Operadores aritméticos y relacionales.
@@ -61,20 +74,20 @@ Los siguientes diagramas representan el funcionamiento de las principales partes
 - Contador de intentos.
 - Algoritmo de búsqueda binaria.
 
-## 8. Cómo ejecutar el programa
+## 9. Cómo ejecutar el programa
 
 1. Descargar o clonar el repositorio.
 2. Abrir la carpeta del proyecto en Spyder.
 3. Verificar que los archivos `principal.py` y `funciones.py` estén en la misma carpeta.
 4. Ejecutar el archivo `principal.py`.
 
-## 9. Autor
+## 10. Autor
 
 Cristofer Herrera
 
 Proyecto académico de Lógica de Programación.
 
-## 10. Videos del proyecto
+## 11. Videos del proyecto
 
 ### Video 1: Explicación del proyecto
 
