@@ -31,17 +31,19 @@ El programa sigue el siguiente procedimiento:
 - **Control de versiones:** GitHub.
 - **Diagramas:** Representación gráfica de las funciones y la arquitectura del sistema.
 
-## 5. Archivos del proyecto
+## 5. Organización del proyecto
 
-El proyecto está organizado en los siguientes archivos:
+El repositorio está organizado en carpetas para diferenciar las versiones del programa:
 
-- `principal.py`: contiene el código principal y controla el menú del programa.
-- `funciones.py`: contiene las funciones para mostrar el menú, presentar las instrucciones, validar las respuestas y ejecutar el juego.
+- `version_1/`: contiene el código y el diagrama de la primera versión.
+- `version_final/`: contiene el código organizado en dos archivos Python y los diagramas definitivos.
+- `videos/version_1/`: contiene los enlaces a los videos de la primera versión.
+- `videos/version_final/`: contiene el espacio destinado a los videos de la versión final.
 - `README.md`: contiene la documentación general del proyecto.
 
 ## 6. Versiones del proyecto
 
-El proyecto tuvo una primera versión desarrollada en un solo archivo, denominada `adivina_el_numero.py`, que contenía toda la lógica del juego.
+El proyecto tuvo una primera versión desarrollada en un solo archivo, denominado `adivina_el_numero.py`, que contenía toda la lógica del juego.
 
 Posteriormente, se realizó una mejora en la organización del código, separándolo en dos archivos:
 
@@ -50,17 +52,17 @@ Posteriormente, se realizó una mejora en la organización del código, separán
 
 Esta modificación permitió organizar mejor el código, facilitar su comprensión y mejorar su mantenimiento.
 
-**Nota:** El archivo `adivina_el_numero.py` se conserva en el repositorio como evidencia de la versión inicial del proyecto. La versión final corresponde a `principal.py` y `funciones.py`.
+**Nota:** Se conserva la primera versión como evidencia de la evolución del proyecto. La versión final corresponde a los archivos `principal.py` y `funciones.py`, ubicados en la carpeta `version_final/`.
 
 ## 7. Diagramas del proyecto
 
 Los siguientes diagramas representan el funcionamiento de las principales partes del programa y la relación entre sus componentes.
 
-- [Diagrama del menú principal](Diagrama_2_menu_principal.png)
-- [Diagrama de la función mostrar instrucciones](Diagrama_Funcion_Instrucciones.png)
-- [Diagrama de la función validar respuesta](Diagrama_Funcion_Respuesta.png)
-- [Diagrama de la función jugar](Diagrama_Flujo_Funcion_Jugar.png)
-- [Diagrama de arquitectura del sistema](Diagrama_Arquitectura_Adivina_El_Numero.png)
+- [Diagrama del menú principal](version_final/Diagrama_2_menu_principal.png)
+- [Diagrama de la función mostrar instrucciones](version_final/Diagrama_Funcion_Instrucciones.png)
+- [Diagrama de la función validar respuesta](version_final/Diagrama_Funcion_Respuesta.png)
+- [Diagrama de la función jugar](version_final/Diagrama_Flujo_Funcion_Jugar.png)
+- [Diagrama de arquitectura del sistema](version_final/Diagrama_Arquitectura_Adivina_El_Numero.png)
 
 ## 8. Conceptos de programación aplicados
 
@@ -77,7 +79,7 @@ Los siguientes diagramas representan el funcionamiento de las principales partes
 ## 9. Cómo ejecutar el programa
 
 1. Descargar o clonar el repositorio.
-2. Abrir la carpeta del proyecto en Spyder.
+2. Abrir la carpeta `version_final/` en Spyder.
 3. Verificar que los archivos `principal.py` y `funciones.py` estén en la misma carpeta.
 4. Ejecutar el archivo `principal.py`.
 
@@ -89,10 +91,11 @@ Proyecto académico de Lógica de Programación.
 
 ## 11. Videos del proyecto
 
-### Video 1: Explicación del proyecto
+### Videos de la primera versión
 
-[Ver video de explicación](https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQDSdyhMQawvRJiZhhKu3E7rAbn0LdAQPCJHVhH6BeH4-TI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RFFKxE)
+- [Video 1: Explicación del proyecto](videos/version_1/video_explicacion.md)
+- [Video 2: Demostración del funcionamiento](videos/version_1/video_demostracion.md)
 
-### Video 2: Demostración del funcionamiento
+### Videos de la versión final
 
-[Ver video de demostración](https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/crherrerafe_uide_edu_ec/IQCmF_11yrKpS6MZiraG_KRkAeGvi6oVPvFJHvKA1W3hiZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DOCy8r)
+Los videos correspondientes a la versión final se incorporarán una vez realizada su grabación.
