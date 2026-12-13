@@ -38,7 +38,7 @@ El repositorio está organizado en carpetas para diferenciar las versiones del p
 - `version_1/`: contiene el código y el diagrama de la primera versión.
 - `version_final/`: contiene el código organizado en dos archivos Python y los diagramas definitivos.
 - `videos/version_1/`: contiene los enlaces a los videos de la primera versión.
-- `videos/version_final/`: contiene el espacio destinado a los videos de la versión final.
+- `videos/version_final/`: contiene los archivos de documentación con los enlaces a los videos de explicación y demostración de la versión final.
 - `README.md`: contiene la documentación general del proyecto.
 
 ## 6. Versiones del proyecto
@@ -88,6 +88,7 @@ Los siguientes diagramas representan el funcionamiento de las principales partes
 Cristofer Herrera
 
 Proyecto académico de Lógica de Programación.
+Fecha de entrega: 13 de diciembre de 2026.
 
 ## 11. Videos de la versión final
 
