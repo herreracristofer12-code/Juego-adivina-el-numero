@@ -89,13 +89,14 @@ Cristofer Herrera
 
 Proyecto académico de Lógica de Programación.
 
-## 11. Videos del proyecto
+## 11. Videos de la versión final
 
-### Videos de la primera versión
+### Video de explicación
+Presentación de la estructura del proyecto, funcionamiento del código y explicación de los diagramas.
 
-- [Video 1: Explicación del proyecto](videos/version_1/video_explicacion.md)
-- [Video 2: Demostración del funcionamiento](videos/version_1/video_demostracion.md)
+[Ver video de explicación](videos/version_final/video_explicacion.md)
 
-### Videos de la versión final
+### Video de demostración
+Demostración práctica del funcionamiento del programa en Python.
 
-Los videos correspondientes a la versión final se incorporarán una vez realizada su grabación.
+[Ver video de demostración](videos/version_final/video_demostracion.md)
